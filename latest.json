@@ -1,0 +1,9 @@
+{
+  "versionName": "0.1.31",
+  "versionCode": 131,
+  "apkUrl": "https://github.com/weiaichengzi/mygo-music-releases/releases/download/v0.1.31/mygo-music-0.1.31-android-universal.apk",
+  "sha256": "6985c55b4c08ab49cb3d95d7bca41331e1a9faad816d2f0eb0f55adce2d0463b",
+  "size": 72446708,
+  "notes": "0.1.31：新增低配车机模式（内存 ≤7GB 自动开启：内部 0.6 倍渲染分辨率、关闭阴影/模糊/背景动画与进度条烟雾、逐字动画降至 30fps），可在 设置 → 性能 切换 自动/开启/关闭。内置网易云插件保持全档位音质。本包为 debug 签名，覆盖安装请与已装版本签名一致。",
+  "publishedAt": "2026-12-08T11:23:00Z"
+}
